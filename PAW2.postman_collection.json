@@ -1,0 +1,288 @@
+{
+  "info": {
+    "_postman_id": "79705409-9767-4fcb-8a2e-8064462a74ba",
+    "name": "PAW2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "14930186"
+  },
+  "item": [
+    {
+      "name": "Fakultas",
+      "item": [
+        {
+          "name": "List Fakultas",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{bearer_token_017c}}"
+              }
+            ],
+            "url": {
+              "raw": "{{BASE_URL}}/fakultas?sort=asc&sortBy=name&limit=3&page=1",
+              "host": ["{{BASE_URL}}"],
+              "path": ["fakultas"],
+              "query": [
+                {
+                  "key": "search",
+                  "value": "ilmu",
+                  "disabled": true
+                },
+                {
+                  "key": "sort",
+                  "value": "asc"
+                },
+                {
+                  "key": "sortBy",
+                  "value": "name"
+                },
+                {
+                  "key": "limit",
+                  "value": "3"
+                },
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Fakultas",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{bearer_token_017c}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\" : \"Fakultas Ilmu Design\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/fakultas",
+              "host": ["{{BASE_URL}}"],
+              "path": ["fakultas"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Show Fakultas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BASE_URL}}/fakultas/6ac61e868f82e6c958c12e01",
+              "host": ["{{BASE_URL}}"],
+              "path": ["fakultas", "6ac61e868f82e6c958c12e01"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Fakultas",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\" : \"FIKR-UPDATE\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/fakultas/123",
+              "host": ["{{BASE_URL}}"],
+              "path": ["fakultas", "123"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Fakultas",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{BASE_URL}}/fakultas/6ac61e868f82e6c958c12e01",
+              "host": ["{{BASE_URL}}"],
+              "path": ["fakultas", "6ac61e868f82e6c958c12e01"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Prodi",
+      "item": [
+        {
+          "name": "Create Prodi",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"kode\" : \"SI\",\n    \"nama_prodi\" : \"Sistem Informasi\",\n    \"fakultas_id\" : \"6ac63d940c7c6b9b4e3cf6f7\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/prodi",
+              "host": ["{{BASE_URL}}"],
+              "path": ["prodi"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List Prodi",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{BASE_URL}}/prodi?sort=asc&sortBy=kode&limit=10&page=1",
+              "host": ["{{BASE_URL}}"],
+              "path": ["prodi"],
+              "query": [
+                {
+                  "key": "search",
+                  "value": "ekonomi",
+                  "disabled": true
+                },
+                {
+                  "key": "sort",
+                  "value": "asc"
+                },
+                {
+                  "key": "sortBy",
+                  "value": "kode"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Prodi",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"kode\" : \"SI-UPDATE-1\",\n    \"nama_prodi\" : \"Sistem Informasi Update 1\",\n    \"fakultas_id\" : \"6ac63d940c7c6b9b4e3cf6f7\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/prodi/6ac8cb57c5fdf4ca008dead4",
+              "host": ["{{BASE_URL}}"],
+              "path": ["prodi", "6ac8cb57c5fdf4ca008dead4"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Prodi",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{BASE_URL}}/prodi/6ac8cb57c5fdf4ca008dead4",
+              "host": ["{{BASE_URL}}"],
+              "path": ["prodi", "6ac8cb57c5fdf4ca008dead4"]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"celvine\",\n    \"email\": \"celvine@mail.com\",\n    \"password\": \"12345678\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/register",
+              "host": ["{{BASE_URL}}"],
+              "path": ["register"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\" : \"celvine@mail.com\",\n    \"password\" : \"12345678\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/login",
+              "host": ["{{BASE_URL}}"],
+              "path": ["login"]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "bearer_token_017c",
+      "secret": true
+    },
+    {
+      "key": "bearer_token_017c",
+      "secret": true
+    }
+  ]
+}
